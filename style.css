@@ -655,7 +655,7 @@ html,body{
     transform: scale(1.1,1.1);
     transition: 0.2s ease-in-out;
 }
-@media(min-width:390px) and (max-width:480px){
+@media(min-width:350px) and (max-width:480px){
     .play{
         width: 11%;
         height: 5%;
