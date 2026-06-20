@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<link rel="stylesheet" href="style.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Scramble</title>
+</head>
+<body>
+    <div class="main-container">
+        <div class="navigation">
+            <h1 class="head">WORD GAME</h1>
+        </div>
+        <svg class="light" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386-1.591 1.591M21 12h-2.25m-.386 6.364-1.591-1.591M12 18.75V21m-4.773-4.227-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0Z" />
+</svg>
+<svg class="dark" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.72 9.72 0 0 1 18 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 0 0 3 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 0 0 9.002-5.998Z" />
+</svg>
+
+
+        <div class="card">
+            <div class="numbers">1</div>
+            <div class="restart" onclick="rstart()">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0 3.181 3.183a8.25 8.25 0 0 0 13.803-3.7M4.031 9.865a8.25 8.25 0 0 1 13.803-3.7l3.181 3.182m0-4.991v4.99" />
+</svg>
+
+            </div>
+            <h2 class="key">....</h2>
+            <input type="text" class="input" placeholder="Enter Answer" onkeyup="update()">
+            <h3 class="words"> </h3>
+            <h2 class="re"></h2>
+            <button class="ans" onclick="check()">Check</button>
+            <button class="btn" onclick="change()">Next</button>
+        </div>
+        <div class="second">
+            <h3 class="score">Score: 0</h3>
+            <h3 class="hint" onclick="hint()">Hint</h3>
+            <h4 class="answers"></h4>
+        </div>
+        <div class="vidai" onclick="vidai()">Answers</div>
+        <h4 class="play" onclick="plays()">How to play?</h4>
+        <div class="aaa">
+            <h3 class="anns" >Answers</h3><h2 class="close" onclick="closee()">Close</h2>
+            <h5 class="anns1" onclick="ansone()">Question 1</h5>
+            <h5 class="anns2" onclick="anstwo()">Question 2 </h5>
+            <h5 class="anns3" onclick="ansthree()">Question 3</h5>
+            <h5 class="anns4" onclick="ansfour()">Question 4</h5>
+            <h5 class="anns5" onclick="ansfive()">Question 5</h5>
+            <h5 class="anns6" onclick="anssix()">Question 6</h5>
+            <h5 class="anns7" onclick="ansseven()">Question 7</h5>
+            <h5 class="anns8" onclick="anseight()">Question 8</h5>
+            <h5 class="anns9" onclick="ansnine()">Question 9</h5>
+            <h5 class="anns10" onclick="ansten()">Question 10</h5>
+    </div>
+    <div class="toggle1" onclick="dark()">
+        <div class="toggle2"></div>
+    </div>
+    <div class="about" onclick="mee()">About The Developer</div>
+    </div>
+    <div class="over">
+        <ul>
+            <h4 class="overlay" style="text-align: center;">Overview</h4>
+            <li class="list">Arange the letters in correct order.</li>
+            <li class="list2">Use hint button for hints.</li>
+            <li class="list3">Click the Answer button to get Answers.</li>
+            <li class="list4" onclick="playss()">Close</li>
+        </ul>
+    </div>
+    <div class="me">
+        <h5 class="stop" onclick="enough()">Close</h5>
+        <h2 class="self">About the Developer</h2>
+        <h3 class="names">Developer: Pavanesh S</h3>
+        <h3 class="mail">Email: pavaneshsaminathan@gmail.com</h3>
+    </div>
+</body>
+<script src="game.js"></script>
+</html>
